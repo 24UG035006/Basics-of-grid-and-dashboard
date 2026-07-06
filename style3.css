@@ -1,0 +1,16 @@
+.container{
+    width: 800px;
+    height: 500px;
+    border: 2px solid red;
+    background-color: white;
+    display: grid;
+    grid-template-rows: 100px 100px 100px 100px;
+    grid-template-columns: 200px 200px 200px;
+    gap:10px;
+}
+.item1{
+    background-color: black;
+    justify-self: start;
+    height: 60px;
+    width: 80px;
+}

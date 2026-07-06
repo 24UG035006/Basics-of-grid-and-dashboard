@@ -1,0 +1,57 @@
+.container{
+    width: 800px;
+    height: 500px;
+    border: 2px solid red;
+    background-color: white;
+    display: grid;
+    grid-template-rows: 50px 100px 100px 50px;
+    grid-template-columns: 100px 150px 150px;
+    gap:10px;
+    grid-template-areas: 
+    "header    header      header"
+    "sidebar   content1   content1"
+    "sidebar   content2   content3"
+    "footer    footer      footer";
+}
+.item1{
+    background-color: yellowgreen;
+    grid-area: header;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}
+.item2{
+    background-color: yellowgreen;
+    grid-area: sidebar;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}
+.item3{
+    background-color: yellowgreen;
+    grid-area: content1;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}
+.item4{
+    background-color: yellowgreen;
+    grid-area: content2;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}
+.item5{
+    background-color: yellowgreen;
+    grid-area: content3;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}
+.item6{
+    background-color: yellowgreen;
+    grid-area: footer;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}

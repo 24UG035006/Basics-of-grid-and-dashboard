@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>media query example</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        body{
+            height:100vh;
+            background-color: aliceblue;
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            gap:5px;
+        }
+        .card{
+            background-color: blue;
+            height:100px;
+            width: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color:antiquewhite;
+        }
+        @media (max-width:900px){
+            body{
+                flex-direction: column;
+            }
+            .card{
+                background-color: aquamarine;
+                border-radius: 10px;
+
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <div class="card">resize your browser</div>
+    <div class="card">resize your browser</div>
+    <div class="card">resize your browser</div>
+    <div class="card">resize your browser</div>
+
+</body>
+</html>

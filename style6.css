@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+.title {
+  margin-top: 30px;
+  font-size: 28px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+  padding: 20px;
+}
+
+/* CARD BASE */
+.card {
+  width: 300px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: left;
+}
+
+/* LEFT CARD */
+.blue {
+  background: #1e90ff;
+}
+
+/* MIDDLE CARD */
+.dark {
+  background: #2c2c2c;
+}
+
+/* RIGHT CARD */
+.white {
+  background: #ffffff;
+  color: black;
+}
+
+/* fake UI blocks */
+.icon-box,
+.mini-ui,
+.icons {
+  height: 120px;
+  margin-top: 15px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.2);
+}

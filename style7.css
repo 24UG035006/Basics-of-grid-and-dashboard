@@ -1,0 +1,34 @@
+.container{
+    width: 800px;
+    height: 500px;
+    border: 2px solid red;
+    background-color: white;
+    display: grid;
+    grid-template-rows: 100px 300px 100px;
+    grid-template-columns: 100px 150px 100px;
+    gap:10px;
+    grid-template-areas: 
+    "header header header"
+    "navigation   content   sidebar"
+    "footer   footer   footer";
+}
+.item1{
+    background-color: blue;
+    grid-area: header;
+}
+.item2{
+    background-color: green;
+    grid-area: navigation;
+}
+.item3{
+    background-color: yellow;
+    grid-area: content;
+}
+.item4{
+    background-color: violet;
+    grid-area: sidebar;
+}
+.item5{
+    background-color: black;
+    grid-area: footer;
+}
